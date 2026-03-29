@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="delete.js"></script>
+    <link rel="icon" href="favicon.ico">
+    <title>Document</title>
+</head>
+<body class="flex bg-gray-300 justify-center">
+   
+    <canvas class="bg-green-300" id="game">
+    </canvas>
+
+    <button id="settingBtn" class="relative flex justify-center items-center size-[60px]  text-white bg-gray-400 m-1 shadow-xl rounded-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings-icon lucide-settings"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></svg>
+
+        <div id="settingCtn" class="absolute hidden w-150 h-130 bg-white top-20 right-100 shadow-xl rounded-lg p-3 flex flex-col gap-4 items-center text-black">
+            <div class="flex gap-1 items-center justify-center">
+                <h2>Music :</h2>
+                <input required id="musicVol" type="range" value="10">
+                <span id="musRange">10</span>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+                <h2>Jump :</h2>
+                <input required id="jumpVol" type="range" value="10">
+                <span id="jumpRange">10</span>
+            </div>
+        
+        </div>
+    </button>
+    
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+
+<html>
+
+ 
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <title>Canvas Platform game</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script defer src="./script.js"></script>
+
+</head>
+
+ 
+
+<body class="m-0 overflow-hidden bg-[#87CEEB]">
+
+    <canvas class="block mx-auto bg-[#87CEEB]" id="game"></canvas>
+
+</body>
+
+</html> -->
+
